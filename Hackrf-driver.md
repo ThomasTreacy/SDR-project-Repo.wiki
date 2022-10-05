@@ -1,4 +1,6 @@
-Welcome to the SDR-project-Repo wiki!
+```text
+code();
+
 
 (sdr_project_env) treacyth@tcdastro-Latitude-7290:~$ SoapySDRUtil --probe="driver=hackrf"
 ######################################################
@@ -66,3 +68,4 @@ Probe device driver=hackrf
   Sample rates: 1, 2, 3, 4, 5, ..., 16, 17, 18, 19, 20 MSps
   Filter bandwidths: 1.75, 2.5, 3.5, 5, 5.5, ..., 14, 15, 20, 24, 28 MHz
 
+```
