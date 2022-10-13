@@ -1,4 +1,4 @@
-'''text
+```text
 code();
 
 (sdr_project_env) treacyth@tcdastro-Latitude-7290:~/SDR_data_files/Week5$ soapy_power -r 20M -f 80M:100M -B 10k -O hack_wed_buffer.txt -n 6000 -R -D none --fft-window boxcar --debug -s 8160
@@ -95,4 +95,4 @@ DEBUG: Writer worker threads: 1
 DEBUG: Max. Writer queue size: 1 / 100
 INFO: Total time: 1.104 s
 
-'''
+```
